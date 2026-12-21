@@ -91,7 +91,7 @@ val account = AccountModel(
 fun main() {
     val ownAccountTransfer = OwnAccountTransfer()
     ownAccountTransfer.process(
-        amount = 5000.0,
+        amount = 500.0,
         senderAccountNo = "12345678",
         receiverAccountNo = "98765432",
         onFailure = {errorCode, errorMessage ->
